@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exploring Maharashtra Culture</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Segoe UI', sans-serif;
+            background: linear-gradient(to right, #fff3e0, #ffe0b2);
+            color: #333;
+        }
+
+        header {
+            height: 60vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            background: rgba(0,0,0,0.6);
+            padding: 10px 20px;
+            border-radius: 10px;
+        }
+
+        header p {
+            margin-top: 10px;
+            background: rgba(0,0,0,0.6);
+            padding: 8px 15px;
+            border-radius: 10px;
+        }
+
+        nav {
+            background-color: #138808;
+            padding: 15px;
+            text-align: center;
+            position: sticky;
+            top: 0;
+        }
+
+        nav a {
+            color: white;
+            margin: 15px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #ffd700;
+        }
+
+        .container {
+            width: 90%;
+            max-width: 1100px;
+            margin: 40px auto;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 2rem;
+            color: #d84315;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            padding: 20px;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .card h3 {
+            margin: 15px 0 10px;
+            color: #ff5722;
+        }
+
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Exploring Maharashtra Culture</h1>
+    <p>Traditions • Festivals • Food • Heritage</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#attire">Attire</a>
+    <a href="#festivals">Festivals</a>
+    <a href="#food">Food</a>
+</nav>
+
+<!-- ABOUT -->
+<div class="container" id="about">
+    <h2 class="section-title">About Maharashtra</h2>
+    <div class="cards">
+        <div class="card">
+            <p>
+                Maharashtra is a state located in western India along the Arabian Sea coast.
+                It is one of the most economically and culturally significant states in the country.
+                Mumbai, its capital, is known as the financial capital of India and a major global city.
+                The state has a rich historical background shaped by the Maratha Empire under
+                Chhatrapati Shivaji Maharaj, whose ideals of bravery, governance, and unity still influence Maharashtrian identity today.
+            </p>
+        </div>
+    </div>
+</div>
+
+<!-- ATTIRE -->
+<div class="container" id="attire">
+    <h2 class="section-title">Traditional Attire</h2>
+    <div class="cards">
+        <div class="card">
+            <img src="sareeeeee.jpeg" alt="Paithani Saree">
+            <h3>Paithani & Nauvari Saree</h3>
+            <p>
+                The Paithani saree is one of Maharashtra’s most famous traditional garments,
+                known for its vibrant colors, silk fabric, and intricate gold zari work.
+                The Nauvari saree, worn in a unique nine-yard drape, allows ease of movement
+                and reflects the strength and independence of Maharashtrian women.
+            </p>
+        </div>
+
+        <div class="card">
+            <img src="Divyansh.png" alt="Dhoti Kurta">
+            <h3>Dhoti–Kurta & Pheta</h3>
+            <p>
+                Traditional Maharashtrian men wear a dhoti and kurta, often paired with a pheta (turban).
+                This attire represents dignity, simplicity, and pride in Maratha heritage.
+                The pheta is also a symbol of honour and is worn during festivals and important occasions.
+            </p>
+        </div>
+    </div>
+</div>
+
+<!-- FESTIVALS -->
+<div class="container" id="festivals">
+    <h2 class="section-title">Festivals</h2>
+    <div class="cards">
+        <div class="card">
+            <img src="Ganesh-Chaturthi-Celebration-in-India.jpg" alt="Ganesh Chaturthi">
+            <h3>Ganesh Chaturthi</h3>
+            <p>
+                Ganesh Chaturthi is the most widely celebrated festival in Maharashtra and is dedicated to Lord Ganesha.
+                Families and communities install idols, perform prayers, and participate in grand processions.
+                The festival promotes unity, devotion, and community bonding.
+            </p>
+        </div>
+
+        <div class="card">
+            <img src="happy-indian-family-in-ethnic-attire-performing-gu-2025-01-16-13-09-55-utc--2-.webp" alt="Gudi Padwa">
+            <h3>Gudi Padwa</h3>
+            <p>
+                Gudi Padwa marks the Maharashtrian New Year and the arrival of spring.
+                A decorated Gudi is raised outside homes as a symbol of victory and prosperity.
+                The day represents new beginnings and cultural renewal.
+            </p>
+        </div>
+    </div>
+</div>
+
+<!-- FOOD -->
+<div class="container" id="food">
+    <h2 class="section-title">Maharashtrian Food</h2>
+    <div class="cards">
+        <div class="card">
+            <img src="Image-1_mumbai-vada-pav-1024x538.png" alt="Vada Pav">
+            <h3>Vada Pav</h3>
+            <p>
+                Vada Pav is Maharashtra’s most popular street food, especially in Mumbai.
+                It consists of a spicy potato fritter placed inside a bread bun, served with chutneys.
+                This dish reflects the fast-paced lifestyle and vibrant street culture of the state.
+            </p>
+        </div>
+
+        <div class="card">
+            <img src="coverpage-1024x569.webp" alt="Puran Poli">
+            <h3>Puran Poli & Misal Pav</h3>
+            <p>
+                Puran Poli is a traditional sweet flatbread made using jaggery, lentils, and wheat flour,
+                commonly prepared during festivals such as Gudi Padwa and Holi.
+                Misal Pav, on the other hand, is a spicy curry served with bread and represents
+                the bold and flavorful taste of Maharashtrian cuisine.
+            </p>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <p>BY DIVYANSH PARICHHA</p>
+</footer>
+
+</body>
+</html>
